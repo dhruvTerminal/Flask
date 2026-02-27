@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %} Default Title {% endblock %}</title>
+</head>
+<style>
+    nav{
+        background-color: red;
+        color: white;
+        display: flex;
+        justify-content: center;
+        gap: 7px;<a href="/">
+        
+    }
+    footer{
+        background-color: rgb(5, 92, 92);
+        color: white;
+
+    }
+
+</style>
+<body>
+    <nav>
+        <a href="/"><span>
+            Home
+        </span></a>
+        <a href="/"><span>
+            About
+        </span></a>
+        <a href="/"><span>
+            Contact
+        </span> </a>
+       </nav>
+    
+    {% block content %} {% endblock %}
+    
+    <footer>
+        This is footer
+    </footer>
+</body>
+</html>

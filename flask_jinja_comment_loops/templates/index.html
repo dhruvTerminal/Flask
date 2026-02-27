@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Class - 10 - Nutan Vidya Mandir</title>
+</head>
+<body>
+    <ul>
+        {# This is a comment #}
+        {% for key in marks.keys() %}
+        <li>The marks of {{key}} is {{marks.get(key)}}
+            {% if marks.get(key) > 80 %}
+                <span>Good</span>
+            {% endif %}
+        </li>
+        {% endfor %}
+    </ul>
+
+</body>
+</html>
